@@ -3,7 +3,7 @@
 ## description
 
 `Viessmann-mqtt` est une application écrite en Ruby qui vous permettra : 
-* de collecter tout ou partie des informations disponibles sur votre chaudière Viessmann par l'intermédiaire d'une interface [Optolink](http://easydomoticz.com/forum/viewtopic.php?t=1955) : nombreux modèles existants
+* de collecter tout ou partie des informations disponibles sur votre chaudière Viessmann par l'intermédiaire d'une interface [Optolink](http://easydomoticz.com/forum/viewtopic.php?t=1955) : nombreux [modèles](https://translate.google.com/translate?sl=de&tl=fr&js=y&prev=_t&hl=fr&ie=UTF-8&u=http%3A%2F%2Fopenv.wikispaces.com%2FGer%25C3%25A4te&edit-text=) existants
 * d'afficher ces informations sur des tableaux de bord graphique (dashboard)
 * de contrôler le fonctionnement de votre chaudière à distance (Smartphone ou Web).
 
