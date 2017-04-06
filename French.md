@@ -63,6 +63,7 @@ sudo service mosquitto restart
 ```
 
 installation de viessmann-mqtt
+
 ``` 
 cd $HOME
 git clone https://github.com/mqu/viessmann-mqtt/
@@ -75,7 +76,7 @@ chmod +x viessmann-mqtt
 ```
 
 commandes de base :
-
+```
 ./viessmann-mqtt start
 ./viessmann-mqtt status
 ./viessmann-mqtt stop
