@@ -22,9 +22,18 @@
   * (1) : de publier périodiquement les principales valeurs de la chaudière (température, mode de fonctionnement, puissance) sur un serveur MQTT
   * (2) : les valeurs (commandes et consignes) modifiées sur le serveur MQTT sont réinjectées vers la chaudière
   * (3) : afin de mesurer la consommation de gaz, par heure, par jour, par semaine et par mois, la consommation est mesurée périodiquement et la valeur moyenne est inscrite dans une base de données `Sqlite`
-  * (4) : le serveur MQTT est accessible sur Internet et permet la mise en place de tableau de bord (dashboard) gràce à l'utilisation d'applications génériques compatibles MQTT : [Android](https://play.google.com/store/search?q=mqtt%20dashboard&c=apps&hl=fr)
+  * (4) : le serveur MQTT est accessible sur Internet et permet la mise en place de tableau de bord (dashboard) grâce à l'utilisation d'applications génériques compatibles MQTT : [Android](https://play.google.com/store/search?q=mqtt%20dashboard&c=apps&hl=fr), [Cayenne](https://mydevices.com/)
+
+## prérequis techniques
+* une chaudière [Viessmann compatible](https://translate.google.com/translate?sl=de&tl=fr&js=y&prev=_t&hl=fr&ie=UTF-8&u=http%3A%2F%2Fopenv.wikispaces.com%2FGer%25C3%25A4te&edit-text=) avec le protocole P300, et de préférence dont le type est 20CB
+* un adaptateur Optolink de fabrication artisanale ou fabriquée sur mesure : évitez le matériel proposé à la vente par Viessmann pour un prix très élevé et qui ne permet pas d'avoir le controle sur la solution finale.
+* un ordinateur de type RaspberryPI de préférence ; un PC fera aussi l'affaire
+* un environnement Linux (Raspbian, Debian, Ubuntu de préférence).
+* une connexion Internet avec une box permettant de rendre une partie de votre réseau informatique accessible sur Internet
 
 ## installation
+
+
 
 ## configuration
 
