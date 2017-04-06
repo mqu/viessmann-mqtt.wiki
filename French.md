@@ -83,6 +83,12 @@ v1/home/objects/viessman/data/settings/temp/room/normal 17.0
 v1/home/objects/viessman/data/settings/temp/room/low 14.0
 v1/home/objects/viessman/data/settings/party-mode 0.0
 v1/home/objects/viessman/data/settings/echo-mode 0
+
 ```
 
+
 ## liens
+
+
+## TODO
+* rendre l'application compatible avec plus de [types](https://translate.google.com/translate?sl=de&tl=fr&js=y&prev=_t&hl=fr&ie=UTF-8&u=http%3A%2F%2Fopenv.wikispaces.com%2FGer%25C3%25A4te&edit-text=) de chaudières.
