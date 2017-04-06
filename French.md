@@ -9,7 +9,7 @@
 
 <img src="https://raw.githubusercontent.com/mqu/viessmann-mqtt/master/docs/cayenne-dashboard-viessmann-heater.png" width="450">
 
-<img src="https://raw.githubusercontent.com/mqu/viessmann-mqtt/master/docs/docs/android-mqtt-dashboard.png" alt="Android Dashboard" width=250 />
+<img src="https://raw.githubusercontent.com/mqu/viessmann-mqtt/master/docs/android-mqtt-dashboard.png" alt="Android Dashboard" width=250 />
 
 ## architecture
 
