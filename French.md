@@ -56,7 +56,7 @@ les variables publiées et accessibles sur le serveur MQTT sont les suivantes :
 * le nommage des variables est en principe explicite
 * toute variable qui n'est pas présente dans cette liste n'est pas publiée sur le serveur MQTT ; il est possible de compléter cette liste ponctuellement. Pour cela il faut connaitre l'[adresse](https://github.com/mqu/viessmann-mqtt/blob/master/docs/vitotronic-200-addresses.pdf) associée à la variable sur le controleur de la chaudière et son format.
 
-````
+```
 marc@banana:~ $ mosquitto_sub -h localhost -v -u 'user' -P 'your-password'  -t '#'
 v1/home/objects/viessman/data/temp/indoor 18.3
 v1/home/objects/viessman/data/temp/outdoor 14.8
@@ -83,7 +83,6 @@ v1/home/objects/viessman/data/settings/temp/room/normal 17.0
 v1/home/objects/viessman/data/settings/temp/room/low 14.0
 v1/home/objects/viessman/data/settings/party-mode 0.0
 v1/home/objects/viessman/data/settings/echo-mode 0
-
 ```
 
 
