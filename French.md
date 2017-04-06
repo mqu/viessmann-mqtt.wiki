@@ -9,7 +9,7 @@
 
 ## architecture
 
-`Viessmann-mqtt` est organisé autour d'une ![architecture](https://github.com/mqu/viessmann-mqtt/blob/master/docs/viessmann-mqtt-architecture.png) modulaire dont le coeur est un serveur `MQTT`.
+`Viessmann-mqtt` est organisé autour d'une [architecture](https://github.com/mqu/viessmann-mqtt/blob/master/docs/viessmann-mqtt-architecture.png) modulaire dont le coeur est un serveur `MQTT`.
 
 ## installation
 
