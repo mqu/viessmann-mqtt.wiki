@@ -9,6 +9,8 @@
 
 <img src="https://raw.githubusercontent.com/mqu/viessmann-mqtt/master/docs/cayenne-dashboard-viessmann-heater.png" width="450">
 
+<img src="./docs/android-mqtt-dashboard.png" alt="Android Dashboard" width=250 />
+
 ## architecture
 
 * `Viessmann-mqtt` est organisé autour d'une [architecture](https://github.com/mqu/viessmann-mqtt/blob/master/docs/viessmann-mqtt-architecture.png) modulaire dont le coeur est un serveur `MQTT`.
