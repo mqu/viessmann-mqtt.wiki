@@ -46,7 +46,7 @@ sudo gem install mqtt
 configuration : 
 
 ```
-# add user to dialout group
+# permet de disposer des droits de lecture écriture sur les devices USB de type serial
 sudo usermod -aG dialout $(whoami)
 
 # mot de passe pour le serveur MQTT (mosquitto)
@@ -59,10 +59,10 @@ password_file /etc/mosquitto/passwd
 EOF
 
 sudo service mosquitto restart
+
 ```
 
 installation de viessmann-mqtt
-
 ``` 
 cd $HOME
 git clone https://github.com/mqu/viessmann-mqtt/
