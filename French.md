@@ -37,6 +37,7 @@
 
 ## installation
 
+dépendances logicielles : 
 
 
 ## configuration
@@ -44,5 +45,40 @@
 ## exploitation
 
 ## variables MQTT
+
+les variables publiées et accessibles sur le serveur MQTT sont les suivantes : 
+* les sont organisées par catégories (températures, consignes, modes de fonctionnement)
+* certaines sont accessibles en lecture seule
+* d'autres sont aussi accessibles en écriture (consignes, modes) : */data/settings/*
+* la racine de l'emplacement (path) des variables est configurable (etc/viessmann.yaml)
+* le serveur MQTT enregistre chaque valeur : elles sont mises a jour uniquement lorsque nécessaire (modification)
+* la commande `mosquitto_sub` permet de les lister très simplement :
+
+> marc@banana:~ $ mosquitto_sub -h localhost -v -u 'user' -P 'your-password'  -t '#'
+> v1/home/objects/viessman/data/temp/indoor 18.3
+> v1/home/objects/viessman/data/temp/outdoor 14.8
+> v1/home/objects/viessman/data/temp/boiler 50
+> v1/home/objects/viessman/data/temp/hot-water 43
+> v1/home/objects/viessman/data/temp/gaz 24
+> v1/home/objects/viessman/data/stats/kwh/yesterday 20.61
+> v1/home/objects/viessman/data/stats/kwh/this-month 64.32
+> v1/home/objects/viessman/data/stats/kwh/last-week 47.78
+> v1/home/objects/viessman/data/stats/kwh/today 0.73
+> v1/home/objects/viessman/data/stats/kwh/this-week 21.92
+> v1/home/objects/viessman/data/stats/price/yesterday 1.09
+> v1/home/objects/viessman/data/stats/price/this-month 3.42
+> v1/home/objects/viessman/data/stats/price/last-week 2.54
+> v1/home/objects/viessman/data/stats/price/today 0.04
+> v1/home/objects/viessman/data/stats/price/this-week 1.16
+> v1/home/objects/viessman/data/stats/valve/value 3.0
+> v1/home/objects/viessman/data/stats/heater-power 0
+> v1/home/objects/viessman/data/settings/power/value 2.0
+> v1/home/objects/viessman/data/settings/power/mode 1
+> v1/home/objects/viessman/data/settings/eco-mode 0
+> v1/home/objects/viessman/data/settings/temp/hot-watter 50.0
+> v1/home/objects/viessman/data/settings/temp/room/normal 17.0
+> v1/home/objects/viessman/data/settings/temp/room/low 14.0
+> v1/home/objects/viessman/data/settings/party-mode 0.0
+> v1/home/objects/viessman/data/settings/echo-mode 0
 
 ## liens
