@@ -28,7 +28,7 @@
 
 ## prérequis techniques
 * une chaudière [Viessmann compatible](https://translate.google.com/translate?sl=de&tl=fr&js=y&prev=_t&hl=fr&ie=UTF-8&u=http%3A%2F%2Fopenv.wikispaces.com%2FGer%25C3%25A4te&edit-text=) avec le protocole P300, et de préférence dont le type est 20CB
-* un adaptateur Optolink de fabrication artisanale ou fabriquée sur mesure : évitez le matériel proposé à la vente par Viessmann pour un prix très élevé et qui ne permet pas d'avoir le controle sur la solution finale.
+* un adaptateur Optolink de fabrication artisanale ou fabriqué sur mesure : évitez le matériel proposé à la vente par Viessmann pour un prix très élevé et qui ne permet pas d'avoir le controle sur la solution finale.
 * un ordinateur de type RaspberryPI de préférence ; un PC fera aussi l'affaire
 * un environnement Linux (Raspbian, Debian, Ubuntu de préférence).
 * une connexion Internet avec une box permettant de rendre une partie de votre réseau informatique accessible sur Internet
