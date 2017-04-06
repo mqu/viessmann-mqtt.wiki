@@ -54,6 +54,7 @@ les variables publiées et accessibles sur le serveur MQTT sont les suivantes :
 * le serveur MQTT enregistre chaque valeur : elles sont mises a jour uniquement lorsque nécessaire (modification)
 * la commande `mosquitto_sub` permet de les lister très simplement :
 * le nommage des variables est en principe explicite
+* toute variable qui n'est pas présente dans cette liste n'est pas publiée sur le serveur MQTT ; il est possible de compléter cette liste ponctuellement. Pour cela il faut connaitre l'[adresse](https://github.com/mqu/viessmann-mqtt/blob/master/docs/vitotronic-200-addresses.pdf) associée à la variable sur le controleur de la chaudière et son format.
 
 ````
 marc@banana:~ $ mosquitto_sub -h localhost -v -u 'user' -P 'your-password'  -t '#'
