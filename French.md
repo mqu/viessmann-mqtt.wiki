@@ -46,7 +46,8 @@ sudo gem install mqtt
 configuration : 
 
 ```
-# permet de disposer des droits de lecture écriture sur les devices USB de type serial
+# permet de disposer des droits de lecture écriture
+# sur les devices USB de type serial
 sudo usermod -aG dialout $(whoami)
 
 # mot de passe pour le serveur MQTT (mosquitto)
@@ -60,6 +61,13 @@ EOF
 
 sudo service mosquitto restart
 
+# démarrage du service
+$USER=XXXXXX
+cat >> /etc/rc.local << EOF
+( sleep 1 ; sudo -u $USER viessmann-mqtt start)&
+
+EOF
+
 ```
 
 installation de viessmann-mqtt
@@ -70,12 +78,18 @@ git clone https://github.com/mqu/viessmann-mqtt/
 cd viessmann-mqtt
 chmod +x viessmann-mqtt
 
-./viessmann-mqtt sysinstall  # install packages : ruby, sqlite, gems
-./viessmann-mqtt install     # download and install vitalk (not mandatory if running on raspbian : vitalk binary is given in package) 
-./viessmann-mqtt init        # create mandatory directories
+# install packages : ruby, sqlite, gems
+viessmann-mqtt sysinstall 
+
+# download and install vitalk (not mandatory if 
+# running on raspbian : vitalk binary is given in package) 
+viessmann-mqtt install
+
+# create mandatory directories
+./viessmann-mqtt init
 ```
 
-commandes de base :
+commandes de base concernant le service :
 ```
 ./viessmann-mqtt start
 ./viessmann-mqtt status
