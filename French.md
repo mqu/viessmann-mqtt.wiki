@@ -7,9 +7,7 @@
 * d'afficher ces informations sur des tableaux de bord graphique (dashboard)
 * de contrôler le fonctionnement de votre chaudière à distance (Smartphone ou Web).
 
-![Cayenne Dashboard](https://raw.githubusercontent.com/mqu/viessmann-mqtt/master/docs/cayenne-dashboard-viessmann-heater.png =450x)
-
-<img src="https://github.com/favicon.ico" width="48">
+<img src="https://raw.githubusercontent.com/mqu/viessmann-mqtt/master/docs/cayenne-dashboard-viessmann-heater.png" width="450">
 
 ## architecture
 
