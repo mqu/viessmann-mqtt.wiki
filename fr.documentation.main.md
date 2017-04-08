@@ -144,6 +144,8 @@ v1/home/objects/viessman/data/settings/echo-mode 0
 
 ## liens
 
+forums : 
+* [Bricozone](https://www.bricozone.fr/t/interface-vitodens-200-avec-raspberry-pi.14671/page-9)
 
 ## TODO
 * rendre l'application compatible avec plus de [types](https://translate.google.com/translate?sl=de&tl=fr&js=y&prev=_t&hl=fr&ie=UTF-8&u=http%3A%2F%2Fopenv.wikispaces.com%2FGer%25C3%25A4te&edit-text=) de chaudières.
