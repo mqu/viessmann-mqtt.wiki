@@ -2,5 +2,5 @@ Welcome to the viessmann-mqtt wiki!
 
 Documentation : 
 * in [[English]]
-* in [[French]]
+* in [[French|fr.documentation.main]]
 
