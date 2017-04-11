@@ -149,5 +149,7 @@ forums :
 
 ## TODO
 * rendre l'application compatible avec plus de [types](https://translate.google.com/translate?sl=de&tl=fr&js=y&prev=_t&hl=fr&ie=UTF-8&u=http%3A%2F%2Fopenv.wikispaces.com%2FGer%25C3%25A4te&edit-text=) de chaudières.
+* gestion des process-group
+* documentation monit pour relance en cas de déconnexion USB
 * configuration MQTT en SSL avec certificat Lets'Encrypt.
 * interfaçage avec Jeedom, Domoticz, OpenHAB, ... ; relève probablement et principalement de la documentation.
